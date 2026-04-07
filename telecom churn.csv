@@ -1,0 +1,201 @@
+customer_id,telecom_partner,gender,age,state,city,pincode,date_of_registration,num_dependents,estimated_salary,calls_made,sms_sent,data_used,churn
+1,"Reliance Jio",F,25,Karnataka,Kolkata,755597,2020-01-01,4,124962,44,45,-361,0
+2,"Reliance Jio",F,55,Mizoram,Mumbai,125926,2020-01-01,2,130556,62,39,5973,0
+3,Vodafone,F,57,"Arunachal Pradesh",Delhi,423976,2020-01-01,0,148828,49,24,193,1
+4,BSNL,M,46,"Tamil Nadu",Kolkata,522841,2020-01-01,1,38722,80,25,9377,1
+5,BSNL,F,26,Tripura,Delhi,740247,2020-01-01,2,55098,78,15,1393,0
+6,Vodafone,M,36,Uttarakhand,Chennai,120612,2020-01-01,1,73452,91,24,8109,0
+7,BSNL,F,60,Karnataka,Delhi,609616,2020-01-01,1,110035,36,13,8512,0
+8,BSNL,M,46,"Arunachal Pradesh",Kolkata,866786,2020-01-01,4,104541,87,40,2245,1
+9,"Reliance Jio",F,53,"Himachal Pradesh",Mumbai,765257,2020-01-01,2,79439,34,12,10039,0
+10,BSNL,F,57,Rajasthan,Mumbai,506308,2020-01-01,0,126422,61,33,567,0
+11,Airtel,M,44,Uttarakhand,Chennai,776250,2020-01-01,0,133288,7,7,1275,1
+12,Airtel,M,56,Odisha,Mumbai,642121,2020-01-01,4,135129,39,51,7644,0
+13,Vodafone,F,64,"Uttar Pradesh",Hyderabad,339770,2020-01-01,4,136967,40,4,1911,0
+14,Vodafone,F,70,Chhattisgarh,Kolkata,711206,2020-01-01,0,140219,50,17,7727,0
+15,Vodafone,F,38,"Uttar Pradesh",Delhi,546253,2020-01-01,1,147805,86,20,8058,0
+16,BSNL,M,22,"Tamil Nadu",Mumbai,437585,2020-01-01,3,100340,88,40,6303,0
+17,Vodafone,M,61,"Himachal Pradesh",Hyderabad,734068,2020-01-01,2,59723,16,42,8157,1
+18,"Reliance Jio",M,59,"Madhya Pradesh",Hyderabad,940945,2020-01-01,1,101694,80,20,2605,0
+19,Airtel,F,47,Manipur,Delhi,630028,2020-01-01,1,138037,60,28,1432,0
+20,Vodafone,M,26,"Uttar Pradesh",Hyderabad,516585,2020-01-01,1,109753,95,-1,9993,0
+21,Vodafone,F,58,Goa,Bangalore,316225,2020-01-01,1,118578,94,50,2214,0
+22,Vodafone,M,66,"West Bengal",Bangalore,504153,2020-01-01,2,64468,57,10,8141,0
+23,BSNL,F,26,"Arunachal Pradesh",Chennai,893238,2020-01-01,0,65263,79,0,4426,0
+24,"Reliance Jio",F,71,Gujarat,Bangalore,264045,2020-01-01,1,110373,25,24,2533,0
+25,"Reliance Jio",M,48,Telangana,Delhi,941207,2020-01-01,2,114923,43,8,5994,0
+26,Airtel,F,48,Mizoram,Chennai,651699,2020-01-01,0,94683,28,48,6434,1
+27,Vodafone,M,58,"Himachal Pradesh",Delhi,133421,2020-01-01,3,50853,36,5,5604,0
+28,BSNL,M,20,Karnataka,Delhi,801389,2020-01-01,2,133235,99,4,5044,0
+29,Airtel,M,64,Gujarat,Kolkata,106829,2020-01-01,2,103868,20,39,8314,0
+30,"Reliance Jio",M,53,Maharashtra,Kolkata,270313,2020-01-01,4,61335,4,45,7268,0
+31,Vodafone,M,29,Chhattisgarh,Kolkata,316582,2020-01-01,2,86124,65,22,7592,0
+32,Airtel,M,73,Gujarat,Chennai,832883,2020-01-01,4,61329,25,29,1479,1
+33,BSNL,F,66,Telangana,Mumbai,523021,2020-01-01,3,104227,93,6,837,0
+34,BSNL,F,31,Haryana,Bangalore,830078,2020-01-01,2,106097,89,-2,3927,0
+35,Vodafone,M,58,"West Bengal",Kolkata,856084,2020-01-01,2,104291,51,8,8662,0
+36,"Reliance Jio",F,62,"Madhya Pradesh",Delhi,875931,2020-01-01,0,90788,46,29,4532,0
+37,BSNL,M,73,"Andhra Pradesh",Bangalore,717172,2020-01-01,1,40437,77,6,4239,0
+38,BSNL,M,52,Telangana,Bangalore,947518,2020-01-01,2,69301,69,44,528,1
+39,"Reliance Jio",M,69,Gujarat,Chennai,712223,2020-01-01,1,87166,92,15,-790,0
+40,BSNL,F,26,Sikkim,Mumbai,106161,2020-01-01,4,104164,62,39,8305,0
+41,"Reliance Jio",M,26,"Madhya Pradesh",Hyderabad,974052,2020-01-01,3,71542,16,27,1660,1
+42,"Reliance Jio",M,33,Rajasthan,Mumbai,638965,2020-01-01,0,119789,102,51,8639,0
+43,Airtel,M,48,Odisha,Chennai,504372,2020-01-01,2,126147,0,24,3310,0
+44,Airtel,F,42,Gujarat,Bangalore,983359,2020-01-01,3,71532,75,16,2998,0
+45,BSNL,F,53,Assam,Kolkata,417695,2020-01-01,0,45828,87,30,4939,0
+46,Airtel,F,55,"Himachal Pradesh",Hyderabad,606590,2020-01-01,2,132122,96,31,3183,0
+47,Vodafone,M,33,"West Bengal",Chennai,657984,2020-01-01,4,115283,77,36,3491,0
+48,BSNL,M,52,"West Bengal",Bangalore,730830,2020-01-01,0,75578,46,42,4853,0
+49,Vodafone,F,26,Mizoram,Chennai,839294,2020-01-01,0,145508,88,51,8790,0
+50,Vodafone,F,40,Sikkim,Hyderabad,522390,2020-01-01,3,102431,56,12,754,0
+51,BSNL,F,30,Tripura,Hyderabad,517218,2020-01-01,3,86402,16,27,4865,1
+52,"Reliance Jio",F,35,Mizoram,Delhi,512762,2020-01-01,4,47529,51,8,7563,0
+53,"Reliance Jio",M,28,"Madhya Pradesh",Mumbai,688718,2020-01-01,3,87586,31,19,10131,0
+54,Vodafone,M,70,"Uttar Pradesh",Chennai,937192,2020-01-01,2,104134,66,20,1477,0
+55,BSNL,F,49,Jharkhand,Chennai,462840,2020-01-01,3,25655,32,0,2756,0
+56,"Reliance Jio",M,43,Telangana,Mumbai,350531,2020-01-01,3,131771,92,27,3903,0
+57,BSNL,M,30,Kerala,Hyderabad,153029,2020-01-01,2,21510,70,38,1141,0
+58,Vodafone,F,59,"Arunachal Pradesh",Kolkata,515124,2020-01-01,0,54488,20,17,9285,1
+59,BSNL,F,35,"Uttar Pradesh",Bangalore,826709,2020-01-01,3,73419,61,29,5040,0
+60,"Reliance Jio",M,18,Chhattisgarh,Bangalore,438015,2020-01-01,0,59727,80,16,1683,0
+61,Vodafone,F,42,Karnataka,Kolkata,907782,2020-01-01,2,119872,3,17,3451,0
+62,"Reliance Jio",F,71,Uttarakhand,Hyderabad,306394,2020-01-01,3,136576,14,48,5372,0
+63,BSNL,F,25,Mizoram,Hyderabad,145498,2020-01-01,1,119513,33,19,6143,0
+64,Airtel,M,40,"West Bengal",Kolkata,234208,2020-01-01,1,88703,30,48,484,1
+65,Vodafone,F,44,Mizoram,Kolkata,572957,2020-01-01,1,95271,40,9,2542,0
+66,BSNL,F,47,"Himachal Pradesh",Hyderabad,834880,2020-01-01,0,37927,42,31,6702,0
+67,Vodafone,F,53,Mizoram,Mumbai,422748,2020-01-01,3,138704,83,49,8023,0
+68,Vodafone,F,72,Punjab,Kolkata,646678,2020-01-01,1,124607,25,38,4867,0
+69,Airtel,M,39,Kerala,Mumbai,413226,2020-01-01,2,121809,-1,13,8728,0
+70,"Reliance Jio",M,28,Kerala,Chennai,520338,2020-01-01,2,34463,36,6,-492,0
+71,BSNL,M,50,"West Bengal",Delhi,250131,2020-01-01,4,83907,29,11,8198,0
+72,Vodafone,F,31,"Tamil Nadu",Chennai,534099,2020-01-01,1,54302,105,15,166,0
+73,BSNL,F,43,Uttarakhand,Delhi,554046,2020-01-01,4,101224,33,44,-73,0
+74,Vodafone,F,59,Maharashtra,Mumbai,787762,2020-01-01,4,63041,45,45,4405,0
+75,Airtel,M,61,Manipur,Kolkata,982413,2020-01-01,4,98314,78,29,1369,0
+76,BSNL,M,34,Kerala,Chennai,273053,2020-01-01,0,127804,59,16,3488,0
+77,BSNL,M,44,Mizoram,Bangalore,883211,2020-01-01,1,147453,20,35,5049,0
+78,Vodafone,M,24,Assam,Kolkata,342769,2020-01-01,4,86828,57,29,7743,0
+79,"Reliance Jio",M,61,Jharkhand,Chennai,491303,2020-01-01,0,43619,39,35,9625,1
+80,BSNL,F,64,Sikkim,Mumbai,295488,2020-01-01,2,113686,91,19,1682,0
+81,Vodafone,M,25,Mizoram,Bangalore,644267,2020-01-01,2,131010,27,42,8155,1
+82,"Reliance Jio",M,42,Nagaland,Kolkata,567807,2020-01-01,4,135489,66,10,5821,1
+83,Vodafone,F,55,"Arunachal Pradesh",Chennai,552365,2020-01-01,2,71817,3,18,3096,0
+84,"Reliance Jio",F,22,Assam,Hyderabad,848983,2020-01-01,2,47235,102,-1,7785,0
+85,"Reliance Jio",M,31,Goa,Bangalore,998092,2020-01-01,4,92068,70,39,10269,0
+86,Airtel,F,35,Assam,Hyderabad,209707,2020-01-01,4,72035,80,36,3496,0
+87,Vodafone,F,55,Mizoram,Mumbai,896895,2020-01-01,3,111216,56,30,3507,0
+88,Airtel,F,33,"Himachal Pradesh",Kolkata,100889,2020-01-01,0,122987,78,4,-149,1
+89,BSNL,M,74,Manipur,Chennai,823520,2020-01-01,2,71227,55,0,1337,0
+90,BSNL,M,39,"Uttar Pradesh",Chennai,458766,2020-01-01,3,118200,22,8,10449,0
+91,BSNL,M,28,Bihar,Bangalore,638325,2020-01-01,0,31297,36,-3,2695,0
+92,BSNL,F,22,Uttarakhand,Bangalore,760782,2020-01-01,1,118100,25,5,1467,0
+93,"Reliance Jio",F,62,Maharashtra,Chennai,829044,2020-01-01,2,20720,90,29,2963,0
+94,Vodafone,F,52,Haryana,Hyderabad,298464,2020-01-01,1,100048,39,43,907,0
+95,BSNL,M,42,Uttarakhand,Hyderabad,714661,2020-01-01,2,23948,29,43,359,0
+96,Vodafone,M,62,Maharashtra,Mumbai,740775,2020-01-01,3,30472,76,36,5671,0
+97,BSNL,M,22,"Uttar Pradesh",Delhi,804886,2020-01-01,3,145001,71,43,9224,0
+98,"Reliance Jio",M,32,"Uttar Pradesh",Kolkata,565688,2020-01-01,3,108307,14,35,1889,0
+99,Vodafone,F,40,Rajasthan,Chennai,356048,2020-01-01,1,54706,101,5,3771,0
+100,Airtel,M,59,Manipur,Hyderabad,879464,2020-01-01,2,144251,42,5,3497,1
+101,Vodafone,M,44,Meghalaya,Mumbai,863937,2020-01-01,2,113584,42,41,729,0
+102,"Reliance Jio",M,68,Haryana,Hyderabad,388491,2020-01-01,0,96198,21,40,5271,0
+103,BSNL,M,31,"Madhya Pradesh",Delhi,283382,2020-01-01,1,73367,69,44,4943,0
+104,Vodafone,F,61,"Uttar Pradesh",Hyderabad,100027,2020-01-01,2,103051,15,22,8993,0
+105,Vodafone,M,59,"Uttar Pradesh",Delhi,620044,2020-01-01,1,82246,74,12,8560,0
+106,Vodafone,M,70,"Himachal Pradesh",Mumbai,837746,2020-01-01,3,28513,87,4,5021,1
+107,Vodafone,F,58,Assam,Delhi,385096,2020-01-01,2,58870,98,40,7367,0
+108,Airtel,F,30,Punjab,Delhi,736732,2020-01-01,1,93546,13,26,-683,0
+109,Vodafone,M,27,Karnataka,Chennai,952589,2020-01-01,4,104285,52,25,1868,1
+110,BSNL,M,36,Chhattisgarh,Delhi,635762,2020-01-01,3,53001,-3,24,3695,0
+111,Airtel,F,44,Maharashtra,Bangalore,208672,2020-01-01,4,107123,38,-4,3529,0
+112,BSNL,F,24,Nagaland,Mumbai,955447,2020-01-01,4,22814,96,30,9049,0
+113,"Reliance Jio",M,28,Bihar,Kolkata,150265,2020-01-01,0,54634,20,45,8572,0
+114,Vodafone,M,65,"Madhya Pradesh",Bangalore,726907,2020-01-01,4,102036,75,19,5169,0
+115,Vodafone,F,60,Nagaland,Chennai,691617,2020-01-01,1,29859,25,26,3163,0
+116,BSNL,M,68,Nagaland,Hyderabad,417409,2020-01-01,1,45577,44,9,3931,0
+117,"Reliance Jio",F,40,Nagaland,Chennai,197583,2020-01-01,1,85856,98,52,1781,0
+118,"Reliance Jio",M,24,Chhattisgarh,Chennai,872942,2020-01-01,1,66198,78,36,4517,0
+119,Vodafone,F,72,Maharashtra,Kolkata,828452,2020-01-01,2,92886,79,23,3167,0
+120,BSNL,M,18,"Andhra Pradesh",Hyderabad,528993,2020-01-01,4,96992,93,3,-478,1
+121,Vodafone,M,65,Chhattisgarh,Delhi,762562,2020-01-01,0,55114,65,33,214,0
+122,"Reliance Jio",M,23,"Arunachal Pradesh",Mumbai,778646,2020-01-01,2,149464,73,22,5723,0
+123,Vodafone,M,55,Kerala,Bangalore,265519,2020-01-01,3,126483,32,28,6919,0
+124,Vodafone,F,64,Odisha,Mumbai,110486,2020-01-01,4,32570,53,25,6534,0
+125,Vodafone,M,35,Manipur,Mumbai,804740,2020-01-01,3,35375,77,7,4195,0
+126,Airtel,M,39,Mizoram,Kolkata,954531,2020-01-01,3,33619,25,52,3001,0
+127,"Reliance Jio",M,62,Punjab,Mumbai,788597,2020-01-01,3,56168,90,18,5658,0
+128,BSNL,F,35,"Uttar Pradesh",Hyderabad,152172,2020-01-01,0,22346,95,18,3927,0
+129,Airtel,M,22,"Andhra Pradesh",Mumbai,365201,2020-01-01,0,132796,68,23,2644,0
+130,Vodafone,M,34,Haryana,Hyderabad,924432,2020-01-01,0,132240,57,42,7082,0
+131,BSNL,F,53,Karnataka,Mumbai,892454,2020-01-01,1,107295,8,17,10401,0
+132,Vodafone,M,35,Haryana,Mumbai,864506,2020-01-01,4,91207,43,31,7942,0
+133,BSNL,M,53,"Madhya Pradesh",Kolkata,158608,2020-01-01,3,93214,83,23,4015,0
+134,"Reliance Jio",M,37,Odisha,Bangalore,739980,2020-01-01,3,64145,10,26,-173,0
+135,Airtel,F,63,Manipur,Kolkata,382481,2020-01-01,4,88523,22,9,6211,0
+136,BSNL,M,65,Bihar,Mumbai,449353,2020-01-01,0,54114,37,39,2594,1
+137,BSNL,M,19,Haryana,Bangalore,156611,2020-01-01,0,21407,85,21,5561,0
+138,"Reliance Jio",M,64,"Himachal Pradesh",Chennai,670897,2020-01-01,3,56741,22,1,4821,1
+139,Airtel,F,66,Karnataka,Delhi,773622,2020-01-01,4,43605,81,33,6244,0
+140,"Reliance Jio",M,68,"Tamil Nadu",Bangalore,126830,2020-01-01,2,28548,98,33,1919,1
+141,BSNL,M,48,Bihar,Chennai,873992,2020-01-01,4,145661,25,37,4236,0
+142,Airtel,M,65,Jharkhand,Kolkata,240470,2020-01-01,4,106064,60,27,5329,0
+143,Airtel,M,58,Kerala,Bangalore,931935,2020-01-01,2,102742,25,19,7841,1
+144,"Reliance Jio",M,49,"Uttar Pradesh",Bangalore,759035,2020-01-01,0,145743,62,47,6075,0
+145,Airtel,F,43,Manipur,Chennai,353042,2020-01-01,2,121818,43,27,7217,0
+146,Vodafone,M,35,Tripura,Kolkata,320351,2020-01-01,2,24791,15,26,8421,0
+147,Vodafone,M,44,"Himachal Pradesh",Hyderabad,843578,2020-01-01,4,59042,15,34,4801,0
+148,"Reliance Jio",M,59,Uttarakhand,Kolkata,885229,2020-01-01,2,133539,30,8,2799,0
+149,BSNL,F,50,"Himachal Pradesh",Kolkata,272009,2020-01-01,0,128273,29,11,711,0
+150,"Reliance Jio",M,56,Telangana,Delhi,767351,2020-01-01,3,50807,41,-1,5820,0
+151,"Reliance Jio",M,21,Rajasthan,Delhi,880311,2020-01-01,2,125880,56,42,3559,1
+152,"Reliance Jio",M,67,Assam,Bangalore,298721,2020-01-01,3,28846,18,49,10200,0
+153,Vodafone,F,22,Sikkim,Hyderabad,690314,2020-01-01,2,42843,34,44,4217,0
+154,Airtel,M,23,Haryana,Chennai,486947,2020-01-01,0,69382,85,19,-482,0
+155,"Reliance Jio",M,70,"Arunachal Pradesh",Kolkata,973590,2020-01-01,0,53865,-5,42,9856,0
+156,"Reliance Jio",M,23,Karnataka,Bangalore,972084,2020-01-01,4,27209,85,49,2101,0
+157,Vodafone,F,72,Meghalaya,Bangalore,466929,2020-01-01,0,62577,13,24,5525,0
+158,Airtel,F,47,Bihar,Hyderabad,654557,2020-01-01,4,126629,18,46,8353,0
+159,"Reliance Jio",M,38,Karnataka,Mumbai,417276,2020-01-01,3,140257,93,40,156,1
+160,Airtel,M,72,Punjab,Mumbai,455642,2020-01-01,4,31235,55,5,312,0
+161,Airtel,M,43,Haryana,Bangalore,633285,2020-01-01,2,113024,30,50,4057,0
+162,Airtel,F,27,Goa,Mumbai,544679,2020-01-01,1,36886,89,11,168,0
+163,BSNL,F,38,Meghalaya,Mumbai,872390,2020-01-01,0,99383,91,18,8555,0
+164,Vodafone,F,68,Bihar,Delhi,850188,2020-01-01,0,113555,29,29,3274,0
+165,Vodafone,F,30,Uttarakhand,Mumbai,582663,2020-01-01,3,26351,49,5,3285,0
+166,"Reliance Jio",M,39,Kerala,Chennai,873646,2020-01-01,2,128969,95,-2,2378,0
+167,Vodafone,M,27,Assam,Mumbai,340844,2020-01-01,0,39965,102,18,4990,0
+168,Vodafone,M,34,Jharkhand,Bangalore,260534,2020-01-01,2,65287,69,18,9227,0
+169,Airtel,M,55,Sikkim,Chennai,977395,2020-01-01,0,93934,85,4,5625,0
+170,"Reliance Jio",M,60,Meghalaya,Bangalore,169509,2020-01-01,0,94281,62,40,4428,0
+171,BSNL,M,47,Uttarakhand,Bangalore,385903,2020-01-01,1,80198,28,-1,4942,1
+172,"Reliance Jio",M,40,Odisha,Kolkata,690472,2020-01-01,2,91609,76,40,8171,0
+173,"Reliance Jio",M,18,"Tamil Nadu",Kolkata,719734,2020-01-01,3,100163,12,40,722,1
+174,BSNL,F,53,Punjab,Delhi,505794,2020-01-01,2,118459,60,21,9746,0
+175,"Reliance Jio",M,29,Kerala,Delhi,257901,2020-01-01,4,122685,76,19,1813,0
+176,Vodafone,M,26,"Himachal Pradesh",Hyderabad,605322,2020-01-01,0,47767,17,47,4537,0
+177,BSNL,M,19,"Himachal Pradesh",Hyderabad,275465,2020-01-01,0,98573,80,27,1288,0
+178,Airtel,M,36,Nagaland,Mumbai,483053,2020-01-01,0,130932,57,0,3824,0
+179,Airtel,M,22,Meghalaya,Mumbai,958668,2020-01-01,1,61756,78,41,4519,0
+180,Airtel,M,46,Chhattisgarh,Mumbai,326691,2020-01-01,2,44681,0,45,3747,0
+181,"Reliance Jio",F,55,Maharashtra,Mumbai,387154,2020-01-01,0,121888,-10,9,8344,0
+182,Airtel,M,34,"West Bengal",Bangalore,672973,2020-01-01,2,110008,68,19,4361,0
+183,Vodafone,M,59,Maharashtra,Mumbai,190698,2020-01-01,1,113606,47,12,-297,1
+184,"Reliance Jio",F,36,Telangana,Mumbai,351924,2020-01-01,4,65770,26,19,8990,0
+185,"Reliance Jio",F,40,"Arunachal Pradesh",Delhi,159105,2020-01-01,3,96844,51,9,896,1
+186,"Reliance Jio",F,67,"Himachal Pradesh",Kolkata,538585,2020-01-01,3,115361,24,10,6744,0
+187,"Reliance Jio",M,51,Manipur,Bangalore,294714,2020-01-01,1,47430,49,34,566,0
+188,BSNL,M,58,Tripura,Bangalore,184050,2020-01-01,2,101004,78,32,3938,0
+189,"Reliance Jio",F,48,"Arunachal Pradesh",Bangalore,581869,2020-01-01,2,63598,46,36,4300,0
+190,BSNL,M,49,Gujarat,Hyderabad,617283,2020-01-01,3,96938,68,33,5265,0
+191,"Reliance Jio",M,66,Kerala,Chennai,214048,2020-01-01,0,99159,-3,-1,3838,1
+192,Vodafone,M,29,Nagaland,Kolkata,697605,2020-01-01,3,57925,70,41,5774,0
+193,Airtel,M,21,"Andhra Pradesh",Kolkata,448340,2020-01-01,1,89133,22,6,5990,0
+194,Airtel,M,30,"Uttar Pradesh",Chennai,999230,2020-01-01,1,120001,65,11,6249,1
+195,Vodafone,M,39,Manipur,Mumbai,809089,2020-01-01,2,36810,71,11,8988,0
+196,Vodafone,M,30,Assam,Bangalore,768340,2020-01-01,1,109615,0,7,2956,0
+197,Airtel,F,73,Karnataka,Chennai,567625,2020-01-01,2,122350,49,35,6638,1
+198,"Reliance Jio",F,25,Tripura,Kolkata,813063,2020-01-01,0,25329,38,9,3095,0
+199,BSNL,M,57,Mizoram,Mumbai,550072,2020-01-01,1,93731,88,32,8342,0
+200,"Reliance Jio",F,48,Manipur,Kolkata,638475,2020-01-01,2,114548,27,20,1075,1
